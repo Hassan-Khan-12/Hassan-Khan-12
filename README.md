@@ -13,7 +13,7 @@
 ### 🚀 About Me
 
 - 🎓 BSCS student at **Iqra University**
-- 💻 Passionate about **software development**, **operating systems**, and **problem solving**
+- 💻 Passionate about **CyberSecurity**, **Penetration Testing**, and **problem solving**
 - 🧪 I enjoy experimenting with new tools and technologies
 - 🌱 Currently sharpening my skills in **Info Sec** and **systems programming**
 - 📫 Reach me: *hk1454543@gmail.com*
